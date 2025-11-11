@@ -1,0 +1,10 @@
+<div class="search-bar">
+  <input [(ngModel)]="query" placeholder="Cerca un film..." />
+  <button (click)="search()">Cerca</button>
+</div>
+
+<div class="search-results" *ngIf="movies.length > 0">
+  <div *ngFor="let movie of movies" class="search-result">
+    <a [routerLink]="['/movie', movie.id]">{{ movie.title }}</a>
+  </div>
+</div>

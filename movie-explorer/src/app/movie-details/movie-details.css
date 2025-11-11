@@ -1,0 +1,10 @@
+.movie-detail {
+  max-width: 600px;
+  margin: 2rem auto;
+  text-align: center;
+}
+.movie-detail img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
